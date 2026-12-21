@@ -14,3 +14,8 @@ Este repositorio forma parte de mi aprendizaje de GitHub y gestión de proyectos
 ## Estado
 
 En aprendizaje.
+
+## Próximas mejoras
+
+- Crear herramientas de análisis documental.
+- Automatizar informes de seguimiento.
