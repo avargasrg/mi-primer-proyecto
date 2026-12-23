@@ -1,0 +1,26 @@
+name: Validar documentos CSV
+
+on:
+  push:
+    paths:
+      - 'datos/documentos.csv'
+      - '.github/workflows/validar-csv.yml'
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Comprobar archivo CSV
+        run: |
+          test -f datos/documentos.csv
+
+      - name: Comprobar columnas
+        run: |
+          head -n 1 datos/documentos.csv | grep -q "Documento;Estado;Responsable"
+
+      - name: Resultado
+        run: echo "CSV validado correctamente"
