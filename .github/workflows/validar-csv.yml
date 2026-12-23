@@ -5,7 +5,10 @@ on:
     paths:
       - 'datos/documentos.csv'
       - '.github/workflows/validar-csv.yml'
-
+      
+  pull_request:
+    branches:
+      - main
 jobs:
   validar:
     runs-on: ubuntu-latest
